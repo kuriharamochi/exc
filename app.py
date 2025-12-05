@@ -22,9 +22,7 @@ else:
     st.stop()
 
 
-# ===========================================================
-# 8 TAB CHO 8 TUẦN
-# ===========================================================
+
 tab1, tab2, tab3, tab4, tab5, tab6, tab7, tab8 = st.tabs([
     "Week 01 – Digital Imaging",
     "Week 02 – Point Processing",
@@ -36,9 +34,7 @@ tab1, tab2, tab3, tab4, tab5, tab6, tab7, tab8 = st.tabs([
     "Week 08 – Segmentation & JPEG (DCT)"
 ])
 
-# ===========================================================
-# WEEK 01 — BASIC DIGITAL IMAGING
-# ===========================================================
+
 with tab1:
     st.header("Week 01 – Digital Imaging Fundamentals")
 
@@ -57,9 +53,7 @@ with tab1:
     st.image(quant, caption=f"Quantized ({L} levels)")
 
 
-# ===========================================================
-# WEEK 02 — POINT PROCESSING
-# ===========================================================
+
 with tab2:
     st.header("Week 02 – Point Processing")
 
@@ -77,9 +71,7 @@ with tab2:
     st.image(pow_img, caption="Gamma Correction")
 
 
-# ===========================================================
-# WEEK 03 — HISTOGRAM PROCESSING
-# ===========================================================
+
 with tab3:
     st.header("Week 03 – Histogram Processing")
 
@@ -98,9 +90,7 @@ with tab3:
     st.image(cl, caption="CLAHE Result")
 
 
-# ===========================================================
-# WEEK 04 — SPATIAL FILTERING
-# ===========================================================
+
 with tab4:
     st.header("Week 04 – Spatial Filtering")
 
@@ -121,9 +111,6 @@ with tab4:
     st.image(np.uint8(np.abs(lap)), caption="Laplacian")
 
 
-# ===========================================================
-# WEEK 05 — FREQUENCY DOMAIN
-# ===========================================================
 with tab5:
     st.header("Week 05 – Frequency Domain")
 
@@ -147,9 +134,7 @@ with tab5:
     st.image(low_img, caption="Low Pass Result")
 
 
-# ===========================================================
-# WEEK 06 — PCA & COMPRESSION
-# ===========================================================
+
 with tab6:
     st.header("Week 06 – PCA Compression")
 
@@ -164,9 +149,7 @@ with tab6:
     st.image(restored, caption="PCA Restored Image")
 
 
-# ===========================================================
-# WEEK 07 — RESTORATION & MORPHOLOGY
-# ===========================================================
+
 with tab7:
     st.header("Week 07 – Restoration & Morphology")
 
@@ -188,9 +171,7 @@ with tab7:
     st.image(closed, caption="Closing")
 
 
-# ===========================================================
-# WEEK 08 — SEGMENTATION & JPEG (DCT)
-# ===========================================================
+
 with tab8:
     st.header("Week 08 – Segmentation & JPEG DCT")
 
